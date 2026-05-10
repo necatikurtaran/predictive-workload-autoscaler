@@ -1,0 +1,43 @@
+
+════════════════════════════════════════════════════════════════════
+  Eval-Only Modu — Kayıtlı Modeller Yükleniyor
+════════════════════════════════════════════════════════════════════
+  ✓ LLM advisor aktif | model=gemini-2.5-flash
+  ✓ RF modelleri yüklendi  (9 sunucu)
+  ✓ Shared LSTM yüklendi
+  GraphSAGE snapshot testi yapılıyor…
+  GraphSAGE (saved)      | MAE=6.661 | RMSE=8.823 | R²=0.2016 | MAPE=3670283.9%
+
+════════════════════════════════════════════════════════════════════
+  Autoscaler Simülasyonu — 24 Saatlik Konsolidasyon Testi
+════════════════════════════════════════════════════════════════════
+  t=0.0h | [LLM] dominant_workload=ml_train
+  t=2.0h | [CONSOLIDATE] Optimal combo → 2 servers active | proj_util=40.8% avg / 71.4% max | pred_r
+  t=2.0h | [CONSOLIDATE] Optimal combo → 2 servers active | proj_util=20.2% avg / 24.9% max | pred_r
+  t=2.5h | [REBALANCE] Optimal combo → 2 servers active | proj_util=78.5% avg / 78.5% max | pred_r
+  t=2.5h | [REBALANCE] Optimal combo → 2 servers active | proj_util=20.1% avg / 20.1% max | pred_r
+  t=3.0h | [REBALANCE] Optimal combo → 2 servers active | proj_util=19.1% avg / 19.1% max | pred_r
+  t=10.0h | [LLM] dominant_workload=api_gateway
+  t=20.0h | [LLM] dominant_workload=data_batch
+
+  Metrik                                             RF           LSTM
+  --------------------------------------------------------------------
+  Ort. Aktif Sunucu                                 2.7            2.7
+  Ort. Güç (W)                                      167            190
+  Taban Güç (tüm aktif, W)                         2043           2043
+  Tasarruf Oranı (%)                              91.8%          90.7%
+  Konsolidasyon Sayısı                                1              1
+  Scale-out Sayısı                                    0              0
+  Toplam Tasarruf ($/saat)                      95.7542        95.9342
+  Son Aktif Sunucu                                    2              2
+  Son Uyku Sunucu                                     8              8
+
+  LLM Advisor | online=True | calls=3 | success=3 | failed=0
+
+════════════════════════════════════════════════════════════════════
+  Eval-Only Sonuçları
+════════════════════════════════════════════════════════════════════
+  [RF] Aktif=2.7 | Güç=167W | Konsolide=1 | Tasarruf=$95.7542/saat
+  [LSTM] Aktif=2.7 | Güç=190W | Konsolide=1 | Tasarruf=$95.9342/saat
+
+  ✓ Eval sonuçları → logs/eval_results.json

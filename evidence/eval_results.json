@@ -1,0 +1,34 @@
+{
+  "rf": {
+    "active_avg": 2.6666666666666665,
+    "power_avg": 162.61742619126866,
+    "total_decisions": 2,
+    "consolidations": 1,
+    "scale_outs": 0,
+    "rebalances": 1,
+    "total_power_saved_w": 768.94,
+    "total_cost_saved_per_hour_usd": 95.7492,
+    "current_active_servers": 2,
+    "current_idle_servers": 8,
+    "avg_active_util_pct": 18.98,
+    "max_active_util_pct": 77.53,
+    "pct_ticks_in_target_band": 0.3,
+    "target_util_band": "70–80%"
+  },
+  "lstm": {
+    "active_avg": 2.6666666666666665,
+    "power_avg": 187.4299380275685,
+    "total_decisions": 2,
+    "consolidations": 1,
+    "scale_outs": 0,
+    "rebalances": 1,
+    "total_power_saved_w": 718.91,
+    "total_cost_saved_per_hour_usd": 95.9342,
+    "current_active_servers": 2,
+    "current_idle_servers": 8,
+    "avg_active_util_pct": 8.95,
+    "max_active_util_pct": 87.69,
+    "pct_ticks_in_target_band": 0.7,
+    "target_util_band": "70–80%"
+  }
+}

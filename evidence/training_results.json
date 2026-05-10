@@ -1,0 +1,48 @@
+{
+  "random_forest": {
+    "avg_mae": 6.167644444444445,
+    "avg_r2": 0.7549333333333333
+  },
+  "lstm": {
+    "avg_mae": 5.7139,
+    "avg_r2": 0.8054
+  },
+  "graphsage": {
+    "avg_mae": 11.861,
+    "avg_r2": 0.0405
+  },
+  "autoscaler": {
+    "rf": {
+      "active_avg": 2.4166666666666665,
+      "power_avg": 280.14318951898815,
+      "total_decisions": 39,
+      "consolidations": 2,
+      "scale_outs": 4,
+      "rebalances": 33,
+      "total_power_saved_w": 5194.83,
+      "total_cost_saved_per_hour_usd": 19.03,
+      "current_active_servers": 2,
+      "current_idle_servers": 8,
+      "avg_active_util_pct": 57.29,
+      "max_active_util_pct": 100.0,
+      "pct_ticks_in_target_band": 15.3,
+      "target_util_band": "70–80%"
+    },
+    "lstm": {
+      "active_avg": 2.4375,
+      "power_avg": 282.5649417089954,
+      "total_decisions": 39,
+      "consolidations": 2,
+      "scale_outs": 3,
+      "rebalances": 34,
+      "total_power_saved_w": 5890.42,
+      "total_cost_saved_per_hour_usd": 20.08,
+      "current_active_servers": 2,
+      "current_idle_servers": 8,
+      "avg_active_util_pct": 57.28,
+      "max_active_util_pct": 100.0,
+      "pct_ticks_in_target_band": 12.5,
+      "target_util_band": "70–80%"
+    }
+  }
+}
