@@ -1,6 +1,13 @@
 # Secrets
 .env
 
-# Python cache
+# Python cache and virtual envs
 __pycache__/
-*.pyc
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
+**/.DS_Store
